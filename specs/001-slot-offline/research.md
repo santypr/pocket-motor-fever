@@ -1,0 +1,15 @@
+# Decisiones de diseño · 2026-12-16
+
+Base: [contratos y entorno, §§4–9](../../docs/ESPECIFICACION-SLOT.md) y [secuencia del prototipo](../../docs/ROADMAP-SLOT.md). Son decisiones de diseño, no mediciones.
+
+| Decisión | Motivo | Alternativa descartada |
+| --- | --- | --- |
+| Godot 4 estable estándar, Compatibility, GDScript tipado y runner SceneTree | Mantener dominio y pruebas en el mismo lenguaje, exportar a ambos sistemas sin plugins de pruebas. H0 selecciona y verifica el parche exacto y sus plantillas antes de aceptar código. | .NET, betas y versiones flotantes añaden variabilidad sin necesidad de producto. |
+| Distancia escalar por guía y enteros de 64 bits | El estado y las fronteras se pueden comparar por tick. Con los máximos admitidos, velocidad al cuadrado ≤25×10¹² y radio por agarre ≤2×10¹⁵ caben en 64 bits. | Cuerpos físicos, comparar distancias de pantalla o compensar el truncado por fotograma cambian el resultado. |
+| Pivote delantero y ángulo firmado en `sim2` | La fracción de agarre utilizada permite anticipar el límite sin cambiarlo. Como punto de partida, 24° máximos y 1° por tick permiten recuperar en 0,2 s. Validar la lectura en pantalla pequeña con SC-06. | Girar el dibujo por su centro desplaza la guía. Una animación por FPS no es reproducible y un segundo umbral de salida cambiaría el balance. |
+| Un solo planificador de ticks, desacoplado de la presentación | El [límite de pasos físicos](https://docs.godotengine.org/en/stable/classes/class_engine.html#class-engine-property-max-physics-steps-per-frame) puede ralentizar la ejecución. Medir deuda en el adaptador con tiempo monótono, fuera del dominio, y probar 24 frente a 25 ticks. | Suponer que cada callback refleja todo el tiempo pendiente o avanzar a la vez desde dos bucles. |
+| Capturar el propietario por índice y observar liberación y [cancelación](https://docs.godotengine.org/en/stable/classes/class_inputeventscreentouch.html#class-inputeventscreentouch-property-canceled) fuera del botón | Un gesto puede finalizar fuera del control. Limpiar también al perder foco; no duplicar eventos táctiles emulados. | Consultar solo el estado visual del botón o liberar ante cualquier dedo. |
+| Datos locales con revisiones y dos generaciones comprobables | Hay que recuperar una versión íntegra tras cierre o disco lleno y no repetir puntuaciones. | Sobrescribir un único archivo, guardar resultados desde escenas o depender de sincronización remota. |
+| Validar primero Brisa y P01; carril A fijo en Crono de circuito | Una referencia estable permite repetir las pruebas. Probar ambos carriles en duelos y verificar que la referencia de P03 sea alcanzable antes de congelarla. | Construir todo el garaje antes de observar la curva o igualar artificialmente las longitudes. |
+
+Los enlaces `stable` orientan el diseño; no fijan la herramienta de compilación. Las versiones, hashes, modelos físicos y mediciones se registran al disponer de los binarios y equipos reales, nunca como datos inventados de planificación.

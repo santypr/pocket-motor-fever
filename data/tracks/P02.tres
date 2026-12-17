@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="TrackSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/content/track_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "P02"
+name = "Puerto de Tiza"
+track_rev = 2
+closed = false
+target_laps = 1
+pieces = PackedStringArray(
+"start", "straight", "straight", "straight", "straight", "straight",
+"R22:standard", "L22:standard",
+"straight", "straight", "straight", "straight", "straight", "straight",
+"straight", "straight", "straight", "straight", "straight", "straight",
+"R45:tight", "R45:tight", "R45:tight", "R45:tight",
+"straight", "control", "straight", "straight", "straight", "straight",
+"straight", "straight", "slow", "slow", "straight", "straight",
+"straight", "straight", "straight", "straight", "straight", "straight",
+"L45:standard:dirt", "L45:standard:dirt", "L45:standard:dirt", "L45:standard:dirt",
+"straight", "control", "straight", "straight", "straight", "straight",
+"straight", "straight", "straight", "straight", "straight", "straight",
+"straight", "straight", "straight", "straight", "straight", "straight", "finish")

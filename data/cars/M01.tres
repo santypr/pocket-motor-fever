@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CarSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/content/car_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "M01"
+name = "Brisa"
+family = "Monoplaza"
+max_speed_um_s = 3600000
+acceleration_um_s2 = 4800000
+retention_um_s2 = 3000000
+grip_um_s2 = 8000000

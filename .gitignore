@@ -1,0 +1,17 @@
+.godot/
+build/
+dist/
+*.tmp
+*.swp
+*.log
+.DS_Store
+Thumbs.db
+DerivedData/
+*.keystore
+*.p12
+*.mobileprovision
+export_credentials.cfg
+.env
+.env.*
+!.env.example
+

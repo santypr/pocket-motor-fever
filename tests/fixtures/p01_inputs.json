@@ -1,0 +1,25 @@
+{
+  "track_id": "P01",
+  "car_id": "M01",
+  "approach_tick": 240,
+  "traces": [
+    {
+      "source": "touch",
+      "runs": [
+        {"ticks": 120, "pressed": true},
+        {"ticks": 120, "pressed": false},
+        {"ticks": 120, "pressed": true}
+      ]
+    },
+    {
+      "source": "keyboard",
+      "runs": [
+        {"ticks": 60, "pressed": true},
+        {"ticks": 60, "pressed": true},
+        {"ticks": 75, "pressed": false},
+        {"ticks": 45, "pressed": false},
+        {"ticks": 120, "pressed": false}
+      ]
+    }
+  ]
+}

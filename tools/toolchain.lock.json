@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "godot": {
+    "version": "4.8.stable.official.6b1d9928d",
+    "release": "https://github.com/godotengine/godot-builds/releases/tag/4.8-stable",
+    "windows_x86_64": {
+      "url": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip",
+      "sha256": "a7e86c1dcbf8a1846f5f26c3d35a2bdd222459b5fc74c52f13f4422941e38001"
+    },
+    "linux_x86_64": {
+      "url": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip",
+      "sha256": "df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893"
+    },
+    "macos_arm64": {
+      "url": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_macos.arm64.zip",
+      "sha256": "dfeed8673bc0795672fd895cec7ec0b0a7fe11185b1bff75cfe9883af6f1868a"
+    },
+    "export_templates": {
+      "version": "4.8.stable",
+      "url": "https://github.com/godotengine/godot-builds/releases/download/4.8-stable/Godot_v4.8-stable_export_templates.tpz",
+      "sha256": "b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78"
+    }
+  },
+  "android": {
+    "jdk": {
+      "distribution": "Eclipse Temurin",
+      "version": "17.0.21.1+2",
+      "windows_x86_64_url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_windows_hotspot_17.0.21.1_2.zip",
+      "windows_x86_64_sha256": "eafba0944f777abdc74d5aad16049c9b5a1275b6ce99e2939ba9f7f3e6f08c87"
+    },
+    "sdk_platform": "36",
+    "build_tools": "36.1.0",
+    "ndk": "29.0.14206865",
+    "cmake": "3.22.1",
+    "platform_tools": {
+      "version": "37.0.3",
+      "channel": "stable",
+      "windows_x86_64": {
+        "url": "https://dl.google.com/android/repository/platform-tools_r37.0.3-win.zip",
+        "sha256": "89d108360a3bf2924d3bea837239edaccc22fd6ff5befd3787c4348a9fe4f09d"
+      },
+      "linux_x86_64": {
+        "url": "https://dl.google.com/android/repository/platform-tools_r37.0.3-linux.zip",
+        "sha256": "214548146cadb2ca3508143d8a1d4be4c59de5bb837253e3ede89ed74cf450d1"
+      },
+      "macos_universal": {
+        "url": "https://dl.google.com/android/repository/platform-tools_r37.0.3-darwin.zip",
+        "sha256": "df21339b9371fef9b19264404338dc686f59a88a1dce634b963da344909001d6"
+      }
+    }
+  },
+  "ios": {
+    "xcode": "27.3 (27C47)",
+    "sdk": "iOS 26",
+    "runner_image": "macos-26"
+  }
+}
+

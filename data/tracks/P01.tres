@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="TrackSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/content/track_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "P01"
+name = "Óvalo del Faro"
+track_rev = 2
+closed = true
+target_laps = 3
+pieces = PackedStringArray(
+"start", "straight", "straight", "straight", "straight", "straight", "straight", "straight",
+"R45:standard", "R45:standard", "R45:standard", "R45:standard",
+"straight", "straight", "straight", "straight", "straight", "straight",
+"straight", "straight", "straight", "straight", "straight",
+"R45:standard", "R45:standard", "R45:standard", "R45:standard",
+"straight", "straight", "straight")

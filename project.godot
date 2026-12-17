@@ -1,0 +1,47 @@
+; Engine configuration file.
+; Project settings are versioned; machine-specific credentials are not.
+
+config_version=5
+
+[application]
+
+config/name="Pocket Motor Fever"
+config/description="Slot táctil de carreras: levanta el pulgar antes de la curva."
+config/icon="res://assets/icon.svg"
+run/main_scene="res://scenes/race/prototype.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/handheld/orientation=0
+
+[input]
+
+throttle={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"physical_keycode":32)]
+}
+pause_race={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"physical_keycode":4194305)]
+}
+
+[physics]
+
+2d/default_gravity=0.0
+common/physics_ticks_per_second=120
+common/max_physics_steps_per_frame=8
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.055, 0.08, 0.09, 1)
+

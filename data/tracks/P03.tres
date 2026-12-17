@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TrackSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/content/track_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "P03"
+name = "Patio de los Arcos"
+track_rev = 2
+closed = true
+target_laps = 3
+pieces = PackedStringArray(
+"start", "straight", "straight", "straight",
+"L22:standard", "L22:standard", "half", "R22:standard", "R22:standard",
+"straight", "straight", "straight", "straight", "straight", "straight", "half",
+"R45:wide", "R45:wide", "R45:wide", "R45:wide",
+"straight", "straight", "straight", "straight",
+"L22:standard", "L22:standard", "half", "R22:standard", "R22:standard",
+"straight", "straight", "slow", "straight", "straight", "straight", "half",
+"R45:wide", "R45:wide", "R45:wide", "R45:wide")
